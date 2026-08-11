@@ -1,0 +1,55 @@
+export interface YoloClass {
+  id: string;
+  nameEn: string;
+  nameVi: string;
+  category: 'people' | 'vehicles' | 'animals' | 'objects' | 'food';
+}
+
+export const YOLO_CLASSES: YoloClass[] = [
+  { id: 'person', nameEn: 'person', nameVi: 'người', category: 'people' },
+  { id: 'bicycle', nameEn: 'bicycle', nameVi: 'xe đạp', category: 'vehicles' },
+  { id: 'car', nameEn: 'car', nameVi: 'ô tô', category: 'vehicles' },
+  { id: 'motorcycle', nameEn: 'motorcycle', nameVi: 'xe máy', category: 'vehicles' },
+  { id: 'airplane', nameEn: 'airplane', nameVi: 'máy bay', category: 'vehicles' },
+  { id: 'bus', nameEn: 'bus', nameVi: 'xe buýt', category: 'vehicles' },
+  { id: 'train', nameEn: 'train', nameVi: 'Tàu hỏa', category: 'vehicles' },
+  { id: 'truck', nameEn: 'truck', nameVi: 'xe tải', category: 'vehicles' },
+  { id: 'boat', nameEn: 'boat', nameVi: 'thuyền', category: 'vehicles' },
+  { id: 'traffic light', nameEn: 'traffic light', nameVi: 'đèn giao thông', category: 'objects' },
+  { id: 'fire hydrant', nameEn: 'fire hydrant', nameVi: 'vòi chữa cháy', category: 'objects' },
+  { id: 'stop sign', nameEn: 'stop sign', nameVi: 'biển dừng', category: 'objects' },
+  { id: 'cat', nameEn: 'cat', nameVi: 'mèo', category: 'animals' },
+  { id: 'dog', nameEn: 'dog', nameVi: 'chó', category: 'animals' },
+  { id: 'horse', nameEn: 'horse', nameVi: 'ngựa', category: 'animals' },
+  { id: 'bird', nameEn: 'bird', nameVi: 'chim', category: 'animals' },
+  { id: 'bottle', nameEn: 'bottle', nameVi: 'chai nước / chai nhựa', category: 'objects' },
+  { id: 'cup', nameEn: 'cup', nameVi: 'cốc / ly', category: 'objects' },
+  { id: 'fork', nameEn: 'fork', nameVi: 'nĩa', category: 'objects' },
+  { id: 'knife', nameEn: 'knife', nameVi: 'dao', category: 'objects' },
+  { id: 'spoon', nameEn: 'spoon', nameVi: 'muỗng', category: 'objects' },
+  { id: 'bowl', nameEn: 'bowl', nameVi: 'tô / bát', category: 'objects' },
+  { id: 'banana', nameEn: 'banana', nameVi: 'quả chuối', category: 'food' },
+  { id: 'apple', nameEn: 'apple', nameVi: 'quả táo', category: 'food' },
+  { id: 'orange', nameEn: 'orange', nameVi: 'quả cam', category: 'food' },
+  { id: 'broccoli', nameEn: 'broccoli', nameVi: 'súp lơ', category: 'food' },
+  { id: 'chair', nameEn: 'chair', nameVi: 'ghế', category: 'objects' },
+  { id: 'couch', nameEn: 'couch', nameVi: 'ghế sofa', category: 'objects' },
+  { id: 'potted plant', nameEn: 'potted plant', nameVi: 'chậu cây', category: 'objects' },
+  { id: 'bed', nameEn: 'bed', nameVi: 'giường', category: 'objects' },
+  { id: 'dining table', nameEn: 'dining table', nameVi: 'bàn ăn', category: 'objects' },
+  { id: 'laptop', nameEn: 'laptop', nameVi: 'máy tính xách tay', category: 'objects' },
+  { id: 'mouse', nameEn: 'mouse', nameVi: 'chuột máy tính', category: 'objects' },
+  { id: 'remote', nameEn: 'remote', nameVi: 'điều khiển từ xa', category: 'objects' },
+  { id: 'keyboard', nameEn: 'keyboard', nameVi: 'bàn phím', category: 'objects' },
+  { id: 'cell phone', nameEn: 'cell phone', nameVi: 'điện thoại di động', category: 'objects' },
+  { id: 'book', nameEn: 'book', nameVi: 'sách', category: 'objects' },
+  { id: 'clock', nameEn: 'clock', nameVi: 'đồng hồ', category: 'objects' },
+  { id: 'vase', nameEn: 'vase', nameVi: 'bình hoa', category: 'objects' },
+  { id: 'scissors', nameEn: 'scissors', nameVi: 'kéo', category: 'objects' },
+  { id: 'teddy bear', nameEn: 'teddy bear', nameVi: 'gấu bông', category: 'objects' },
+  { id: 'backpack', nameEn: 'backpack', nameVi: 'ba lô', category: 'objects' },
+  { id: 'umbrella', nameEn: 'umbrella', nameVi: 'cây ô / dù', category: 'objects' },
+  { id: 'handbag', nameEn: 'handbag', nameVi: 'túi xách', category: 'objects' },
+  { id: 'tie', nameEn: 'tie', nameVi: 'cà vạt', category: 'objects' },
+  { id: 'suitcase', nameEn: 'suitcase', nameVi: 'vali', category: 'objects' }
+];

@@ -1,0 +1,10 @@
+{
+  "name": "AI Smart Control - AI STEM Interactive Lab",
+  "description": "Báo cáo dự thi & Nền tảng thực hành AI Smart Control giúp học sinh THCS kết nối AI YOLO với mạch Arduino, Relay và Servo",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
